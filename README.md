@@ -1,2 +1,1 @@
-# Creators.os
-Creators.os 
+npx create-expo-app creator-os
